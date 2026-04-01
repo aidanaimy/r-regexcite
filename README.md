@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# regexcite
+# r-regexcite
 
 <!-- badges: start -->
 
@@ -16,7 +16,7 @@ You can install the development version of regexcite from GitHub with:
 
 ``` r
 # install.packages("devtools")
-devtools::install_github("aidanaimy/regexcite")
+devtools::install_github("aidanaimy/r-regexcite")
 ```
 
 ## Example
